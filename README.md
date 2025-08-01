@@ -1,0 +1,1 @@
+This project includes a file that shows the Python and Pandas used in Jupyter Notebook for the webscaping, the csv is the final product after cleaning the data that was scaped viewable in excel. Download files for best viewing of the project. 
